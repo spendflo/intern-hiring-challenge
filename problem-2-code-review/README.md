@@ -22,22 +22,20 @@ Review it like you'd review a real PR from a colleague. For each issue you find:
 
 No minimum or maximum number of comments. Just focus on what matters.
 
-## Files
+## The PR
 
-Start with `PR-DESCRIPTION.md` — that's the PR description.
+Review the open pull request on this repo: **look at the "Pull requests" tab above** (or [go to it directly](../../pulls)).
 
-**Existing codebase (in `existing/`)** — these are already in production, use them for context:
-- `contracts.controller.ts` — current controller with all existing endpoints
-- `contracts.constants.ts` — status values, event types
-- `contract.schema.ts` — MongoDB schema
-- `bulk-update-contracts.dto.ts` — example DTO for reference
-- `contract.mutation.ts` — how the React frontend calls contract endpoints
+Read the PR description first, then look at the diff.
 
-**The PR (in `pr/`)** — this is what you're reviewing:
-- `renew-contract.dto.ts` — request validation
-- `contracts.controller.ts` — new endpoint
-- `contracts.service.ts` — business logic
-- `contracts.data-access.repository.ts` — database query
-- `contracts.controller.spec.ts` — test
+## Existing codebase (for context)
+
+These files are already in production. Use them to understand how things work today:
+
+- `existing/contracts.controller.ts` — current controller with all existing endpoints
+- `existing/contracts.constants.ts` — status values, event types
+- `existing/contract.schema.ts` — MongoDB schema
+- `existing/bulk-update-contracts.dto.ts` — example DTO for reference
+- `existing/contract.mutation.ts` — how the React frontend calls contract endpoints
 
 Write your review in [../submissions/PROBLEM2.md](../submissions/PROBLEM2.md).
